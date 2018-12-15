@@ -1,2 +1,2 @@
 # Useful links
-* [HTML](https://www.w3schools.com/html/default.asp)
+* [HTML w3schools](https://www.w3schools.com/html/default.asp)
